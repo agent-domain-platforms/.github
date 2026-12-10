@@ -23,3 +23,15 @@ Current packages: [publishing alpha 4](https://github.com/agent-domain-platforms
 [Public task guides and JSON catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/) connect WIF weaving and float checks, FreeSewing Sandy seam validation, PDF product cards, EAN-13 SVG labels, and stained-glass SVG/DXF to their supported profiles and verified archives.
 
 [Five Agent Skills](https://github.com/agent-domain-platforms/agent-domain-platforms/tree/main/skills) provide task descriptions and operational guidance for compatible agents. Search the public GitHub skills directory with task terms, preview the constraints, and select only a fitting profile. A published skill or page is not evidence of independent adoption.
+
+## Domain source repositories
+
+These generated source distributions contain the corresponding released code, tests, examples and exact capability contract. Contributions remain in the canonical monorepo.
+
+- [publishing](https://github.com/agent-domain-platforms/publishing-pdf)
+- [weaving](https://github.com/agent-domain-platforms/weaving-wif)
+- [garment](https://github.com/agent-domain-platforms/garment-patterns)
+- [packaging](https://github.com/agent-domain-platforms/packaging-labels)
+- [stained-glass](https://github.com/agent-domain-platforms/stained-glass-design)
+
+[Organization navigation and task guides](https://agent-domain-platforms.github.io/)
