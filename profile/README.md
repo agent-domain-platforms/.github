@@ -17,3 +17,9 @@ The domain architecture is broader than these first supported profiles. Check th
 Current packages: [publishing alpha 4](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.4), and the unchanged [weaving, garment, packaging and stained-glass alpha 3 archives](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.3). Select each package through its index entry and verify its own release manifest and checksums. Distribution is through GitHub Releases under Apache-2.0, with third-party notices in each package.
 
 [Verification records](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/3c05c641128766cecb112a0cf1b79c534e4209f9/docs/verification-alpha4.md) distinguish source CI, public archive installation, old-state handoff and fresh supplied-package consumers. [The publishing alpha 3 defect and separate alpha 4 recheck](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/3c05c641128766cecb112a0cf1b79c534e4209f9/docs/alpha4-consumer-results.md) remain documented. Independent discovery, voluntary selection and adoption require their own evidence.
+
+## Find a task
+
+[Public task guides and JSON catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/) connect WIF weaving and float checks, FreeSewing Sandy seam validation, PDF product cards, EAN-13 SVG labels, and stained-glass SVG/DXF to their supported profiles and verified archives.
+
+[Five Agent Skills](https://github.com/agent-domain-platforms/agent-domain-platforms/tree/main/skills) provide task descriptions and operational guidance for compatible agents. Search the public GitHub skills directory with task terms, preview the constraints, and select only a fitting profile. A published skill or page is not evidence of independent adoption.
