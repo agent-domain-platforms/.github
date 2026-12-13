@@ -21,7 +21,7 @@ Each result below comes from a synthetic example. Follow a task link for the inp
 
 ## Try a subtitle recut offline
 
-Extract the [tested source ZIP](https://github.com/agent-domain-platforms/agent-domain-platforms/archive/734f6da5136c4b25d203883f515865a08ec18a11.zip). From the extracted root, run these commands with Python 3.12 and a fresh output directory.
+Extract the [tested source ZIP](https://github.com/agent-domain-platforms/agent-domain-platforms/archive/49b4cd13403150aca9add0789d34ffb72c9a55a0.zip). From the extracted root, run these commands with Python 3.12 and a fresh output directory.
 
 ```sh
 python -I -S -B tools/try_workflow.py subtitles --checkout --out local-subtitles
