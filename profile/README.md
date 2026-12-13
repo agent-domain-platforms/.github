@@ -1,43 +1,45 @@
 # Agent Domain Platforms
 
-Open-source domain platforms for external agents that need to inspect shared state, compose operations, validate a candidate, preserve a committed revision after failure, and export checked results.
+Eight open-source libraries for editing and checking files. Start with a result, compare your input with the supported profile, then choose the CLI or its optional agent guide.
 
-[Machine-readable platform index](https://raw.githubusercontent.com/agent-domain-platforms/agent-domain-platforms/main/capabilities.json) · [Choose a platform](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/catalog.md) · [Source repository](https://github.com/agent-domain-platforms/agent-domain-platforms)
+[Task guides](https://agent-domain-platforms.github.io/agent-domain-platforms/) · [한국어 실행 가이드](https://agent-domain-platforms.github.io/agent-domain-platforms/ko/) · [Task catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/catalog.json) · [Eight agent skills](https://agent-domain-platforms.github.io/.well-known/agent-skills/index.json)
 
-| Domain | Current alpha profile | Outputs |
+## What can I check?
+
+Each result below comes from a synthetic example. Follow a task link for the input files and checks.
+
+| Library source | Task | Checked result |
 | --- | --- | --- |
-| [Publishing](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/platforms/publishing.md) | Reflow a four-column A4 product table while tracking row IDs and page changes. Compare approved copy and layout alternatives within a render budget. | Multipage PDF and row locations or a comparison of card candidates |
-| [Weaving](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/platforms/weaving.md) | Search for treadling changes that meet float limits across repeat boundaries. Edit a four- or eight-shaft WIF while preserving metadata and color assignments. | Ranked alternatives with changed picks and crossing counts |
-| [Garment patterns](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/platforms/garment.md) | Change a Sandy waistband to 40 or 50 mm while preserving waist and total length. Check three explicit sizes together before exporting a pattern set. | Checked waistband geometry or a validated three-size set |
-| [Packaging labels](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/platforms/packaging.md) | Check left and right EAN-13 quiet zones in the rendered label PDF. Generate two SKU variants from one template and check each approval separately. | Quiet-zone measurements or separate label outputs for the two SKUs |
-| [Stained glass](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/platforms/stained-glass.md) | Inspect straight PDF paths for open ends, closed contours and scale discrepancies. Split a rectangular piece vertically and track the resulting three pieces. | Read-only PDF report or a three-piece design with material and lineage checks |
-| [Quilting](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/tasks/quilting.md) | Recalculate cuts, assembly counts and purchases from a new quilt grid. Extract cutting rows from a text PDF with page and line evidence for review. | Proposed resize with quantities or reviewable PDF rows |
-| [Subtitles](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/tasks/subtitles.md) | Convert a single-source 25 fps CMX 3600 edit list into deletion intervals for SRT review. Distinguish fixed offset, accumulating drift and one timing jump using supplied cue matches. | Source-clock cut evidence or a read-only timing diagnosis, including inconclusive results |
-| [Stage lighting](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/tasks/lighting.md) | Reconcile a grandMA3 Patch2PDF CSV with MVR fixtures using explicit mapping. Read single-break GDTF mode footprints to detect understated DMX ranges and hidden overlaps. | Per-row mapping and footprint evidence with unresolved conflicts blocking commit |
+| [PDF catalogs](https://github.com/agent-domain-platforms/publishing-pdf) | [Where did the last catalog row go?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/publishing/#example) | One A4 page with 11 rows. SKU-011 starts page 2 with all four headings repeated. |
+| [Weaving drafts](https://github.com/agent-domain-platforms/weaving-wif) | [Which treadle will shorten this float?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/weaving/#example) | Treadle 1 at pick 2 leaves an unbounded warp float. Treadle 4 passes the three-crossing limit on both faces. |
+| [Garment patterns](https://github.com/agent-domain-platforms/garment-patterns) | [Can a taller waistband keep the same skirt length?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/garment/#example) | 40 mm band and 475 mm panel. 50 mm band and 465 mm panel, still 515 mm in total. |
+| [Packaging labels](https://github.com/agent-domain-platforms/packaging-labels) | [Can a readable barcode still fail?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/packaging/#example) | Both label PDFs decode to the same EAN-13. The marked PDF fails both quiet zones and cannot be committed. |
+| [Stained-glass design](https://github.com/agent-domain-platforms/stained-glass-design) | [Can I split a piece without changing glass quantities?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/stained-glass/#example) | Two rectangles total 6,000 mm². Three pieces of 1,500, 2,100 and 2,400 mm² keep both material totals. |
+| [Quilt patterns](https://github.com/agent-domain-platforms/quilting-patterns) | [How much fabric does the larger grid need?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/quilting/#example) | The pattern lists 18 inches where 22½ are needed. Moving from 12 to 20 blocks requires 36 inches and preserves the other size. |
+| [Subtitle recuts](https://github.com/agent-domain-platforms/subtitles-recut) | [Which subtitles cross a cut?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/subtitles/#example) | Four cuts leave six cues to review across two SRT tracks. After those decisions the Korean cue at 9.000 s starts at 5.800 s. |
+| [Stage lighting](https://github.com/agent-domain-platforms/lighting-patch) | [Which DMX slots collide?](https://agent-domain-platforms.github.io/agent-domain-platforms/tasks/lighting/#example) | Three fixtures match by UUID or an explicit mapping. The update overlaps slots 5–8 in universe 1, so the original handoff stays intact. |
 
-The domain architecture is broader than these first supported profiles. Check the input constraints, prerequisites and unsupported tasks in the index, then read the selected version's capability card. Each platform has its own local domain state and JSON CLI. The external agent chooses the operations and recovery steps.
+## Try a subtitle recut offline
 
-Install the [alpha 9 archives](https://github.com/agent-domain-platforms/agent-domain-platforms/releases/tag/v0.1.0-alpha.9) and verify SHA256SUMS. The [agent catalog](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/capabilities.json) lists the current versions, inputs and limitations for all eight packages.
+Extract the [tested source ZIP](https://github.com/agent-domain-platforms/agent-domain-platforms/archive/734f6da5136c4b25d203883f515865a08ec18a11.zip). From the extracted root, run these commands with Python 3.12 and a fresh output directory.
 
-[Alpha 9 verification and limits](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/v0.1.0-alpha.9/docs/verification-alpha9.md) · [Earlier verification records](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/README.md#verification-and-boundaries)
+```sh
+python -I -S -B tools/try_workflow.py subtitles --checkout --out local-subtitles
+python -I -S -B tools/try_workflow.py subtitles --verify local-subtitles
+```
 
-## Find a task
+The subtitle example uses known cuts, prepared review decisions and two SRT tracks. The WIF, quilt-table and lighting examples also run without package installation. PDF table review requires the quilting PDF extra.
 
-[Public task guides and the JSON catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/) describe the supported inputs, first example and limits for each of the eight domains.
+## Choose a workflow for your own files
 
-[Five Agent Skills](https://github.com/agent-domain-platforms/agent-domain-platforms/tree/main/skills) provide task descriptions and operational guidance for compatible agents. Search the public GitHub skills directory with task terms, preview the constraints, and select only a fitting profile. A published skill or page is not evidence of independent adoption.
+- [First checks](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/docs/first-checks/README.md) list supported inputs, version checks and what the commands will write.
+- [Browse the skills](https://github.com/agent-domain-platforms/agent-domain-platforms/tree/main/skills) or use the skills CLI to list them without installing.
+- [Releases](https://github.com/agent-domain-platforms/agent-domain-platforms/releases) and [capability index](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/capabilities.json) provide versioned archives, SHA-256 hashes, constraints and command arguments.
 
-## Domain source repositories
+```sh
+skills add https://agent-domain-platforms.github.io/ --list
+```
 
-These generated source distributions contain the corresponding released code, tests, examples and exact capability contract. Contributions remain in the canonical monorepo.
+[Source and contributions](https://github.com/agent-domain-platforms/agent-domain-platforms) · [Alpha 9 verification](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/v0.1.0-alpha.9/docs/verification-alpha9.md) · [Report a result or blocker](https://github.com/agent-domain-platforms/agent-domain-platforms/issues/new?template=workflow.yml)
 
-- [publishing](https://github.com/agent-domain-platforms/publishing-pdf)
-- [weaving](https://github.com/agent-domain-platforms/weaving-wif)
-- [garment](https://github.com/agent-domain-platforms/garment-patterns)
-- [packaging](https://github.com/agent-domain-platforms/packaging-labels)
-- [stained-glass](https://github.com/agent-domain-platforms/stained-glass-design)
-- [quilting](https://github.com/agent-domain-platforms/quilting-patterns)
-- [subtitles](https://github.com/agent-domain-platforms/subtitles-recut)
-- [lighting](https://github.com/agent-domain-platforms/lighting-patch)
-
-[Organization navigation and task guides](https://agent-domain-platforms.github.io/)
+Reports are optional and public. Use a synthetic example and omit private information. Agents need user permission before posting.
