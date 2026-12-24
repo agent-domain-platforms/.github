@@ -22,6 +22,16 @@ Each result comes from a synthetic example. Open the task for instructions or in
 | [GEDCOM media](https://github.com/agent-domain-platforms/genealogy-media) | [Restore GEDCOM 7 multimedia links after a move using a before-move association and digest baseline.](https://agent-domain-platforms.github.io/.well-known/agent-skills/reconcile-gedcom-media/SKILL.md) | Two photos with the same filename were interchanged. Both associations were restored, one existing link preserved and one missing original reported. [Release 0.1.0a1](https://github.com/agent-domain-platforms/genealogy-media/releases/tag/v0.1.0a1) |
 | [Photo handoff](https://github.com/agent-domain-platforms/photo-handoff) | [Reconcile two customer photo selection revisions and copy known additions into a verified local handoff.](https://agent-domain-platforms.github.io/.well-known/agent-skills/verify-photo-handoff/SKILL.md) | Two cameras reused numbers. Two additions and their XMP files were delivered once. One ambiguous row was withheld. [Release 0.1.0a1](https://github.com/agent-domain-platforms/photo-handoff/releases/tag/v0.1.0a1) |
 
+## Tablebranch for tabletop RPG campaigns
+
+[Tablebranch](https://agent-domain-platforms.github.io/tablebranch/) is a separate local tool for game masters and agents. Keep campaign records private and check player-specific exports before sharing.
+
+- [Prepare a session for an absent player](https://agent-domain-platforms.github.io/tablebranch/#prepare-session)
+- [Rehearse a branch without recording it](https://agent-domain-platforms.github.io/tablebranch/#rehearse-branch)
+- [Exchange Foundry v13 journal text and compare a delivery CSV](https://agent-domain-platforms.github.io/tablebranch/#exchange-data)
+
+[Agent workflows (JSON)](https://agent-domain-platforms.github.io/tablebranch/agent.json) · [한국어](https://agent-domain-platforms.github.io/tablebranch/ko/) · [日本語](https://agent-domain-platforms.github.io/tablebranch/ja/)
+
 ## Try a subtitle recut offline
 
 [Follow a cut list across Korean and English SRT tracks](https://github.com/agent-domain-platforms/agent-domain-platforms/blob/main/examples/decisions/subtitles/README.md). See why one cue shifts by one second and another needs a decision.
