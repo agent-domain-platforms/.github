@@ -2,7 +2,7 @@
 
 Eleven open-source libraries for editing and checking files. Start with a result, compare your input with the supported profile, then choose the CLI or its optional agent guide.
 
-[Task guides](https://agent-domain-platforms.github.io/agent-domain-platforms/) · [한국어 실행 가이드](https://agent-domain-platforms.github.io/agent-domain-platforms/ko/) · [Task catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/catalog.json) · [Eleven agent skills](https://agent-domain-platforms.github.io/.well-known/agent-skills/index.json)
+[Task guides](https://agent-domain-platforms.github.io/agent-domain-platforms/) · [한국어 실행 가이드](https://agent-domain-platforms.github.io/agent-domain-platforms/ko/) · [Task catalog](https://agent-domain-platforms.github.io/agent-domain-platforms/catalog.json) · [Agent skills](https://agent-domain-platforms.github.io/.well-known/agent-skills/index.json)
 
 ## What can I check?
 
@@ -29,8 +29,9 @@ Each result comes from a synthetic example. Open the task for instructions or in
 - [Prepare a session for an absent player](https://agent-domain-platforms.github.io/tablebranch/#prepare-session)
 - [Rehearse a branch without recording it](https://agent-domain-platforms.github.io/tablebranch/#rehearse-branch)
 - [Exchange Foundry v13 journal text and compare a delivery CSV](https://agent-domain-platforms.github.io/tablebranch/#exchange-data)
+- [Transfer one journal page after GM review](https://agent-domain-platforms.github.io/tablebranch/#journal-pages)
 
-[Agent workflows (JSON)](https://agent-domain-platforms.github.io/tablebranch/agent.json) · [한국어](https://agent-domain-platforms.github.io/tablebranch/ko/) · [日本語](https://agent-domain-platforms.github.io/tablebranch/ja/)
+[Session prep skill (MIT)](https://agent-domain-platforms.github.io/.well-known/agent-skills/trpg-session-prep/SKILL.md) · [Agent workflows (JSON)](https://agent-domain-platforms.github.io/tablebranch/agent.json) · [한국어](https://agent-domain-platforms.github.io/tablebranch/ko/) · [日本語](https://agent-domain-platforms.github.io/tablebranch/ja/)
 
 ## Try a subtitle recut offline
 
